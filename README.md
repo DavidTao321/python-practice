@@ -36,6 +36,12 @@ python-practice/
 | 16 | [basics/16_data_container_practice.py](basics/16_data_container_practice.py) | 2026-11-23 | 数据容器综合练习：教务管理系统（嵌套字典增删改查 + 三科最高/最低/平均分与极值学员统计）
 | 17 | [basics/17_functions.py](basics/17_functions.py) | 2026-11-24 | 函数练习：圆/长方形/三角形面积、统计元音字母个数、成绩列表最高/最低/平均分（多返回值） |
 | 20 | [basics/20_function_cases.py](basics/20_function_cases.py) | 2026-11-26 | 函数案例：递归求阶乘 fact(n) |
+| 09 | [basics/09_flow_control_practice2.py](basics/09_flow_control_practice2.py) | 2026-12-02 | 流程控制综合练习：用户名密码登录重试、猜数字游戏（1-1000 内 5 的倍数求和、统计字符串 a/k 个数），代码以注释形式保留 |
+| 10 | [basics/10_lists_practice.py](basics/10_lists_practice.py) | 2026-12-02 | 列表练习：遍历、排序取最值、合并去重、1-20 平方列表（含列表推导式）、提取偶数并求平方 |
+| 11 | [basics/11_list_exercises.py](basics/11_list_exercises.py) | 2026-12-02 | 列表练习：三个列表合并去重后升序排序、提取能被 3 或 5 整除的数的平方、提取正数 |
+| 18 | [basics/18_advanced_functions.py](basics/18_advanced_functions.py) | 2026-12-02 | 函数进阶：*args 不定长位置参数、**kwargs 不定长关键字参数（round/print 选项）求最值、平均值 |
+| 19 | [basics/19_lambda.py](basics/19_lambda.py) | 2026-12-02 | 匿名函数 lambda：分割线、两数求和、按字符串长度排序（sort key=lambda） |
+| 21 | [basics/21_function_cases_2.py](basics/21_function_cases_2.py) | 2026-12-02 | 函数案例2：订单总额计算（商品金额、优惠券满减、积分抵扣、运费） |
 | [module01/01_import_module.py](module01/01_import_module.py) | 2026-12-02 | 模块导入：import / import as / from import / from import as / from import * 五种写法（示例以注释形式保留） |
 
 > 新练习按上传顺序依次加 `01_`、`02_`… 数字前缀，仅用于排序，文件名保持可读。
