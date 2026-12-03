@@ -43,6 +43,7 @@ python-practice/
 | 19 | [basics/19_lambda.py](basics/19_lambda.py) | 2026-12-02 | 匿名函数 lambda：分割线、两数求和、按字符串长度排序（sort key=lambda） |
 | 21 | [basics/21_function_cases_2.py](basics/21_function_cases_2.py) | 2026-12-02 | 函数案例2：订单总额计算（商品金额、优惠券满减、积分抵扣、运费） |
 | [module01/01_import_module.py](module01/01_import_module.py) | 2026-12-02 | 模块导入：import / import as / from import / from import as / from import * 五种写法（示例以注释形式保留） |
+| 22 | [package01/22_package.py](package01/22_package.py) | 2026-12-03 | 包的使用：from unit import * 后访问 unit.pi（配套自定义包见 `package01/unit/`） |
 
 > 新练习按上传顺序依次加 `01_`、`02_`… 数字前缀，仅用于排序，文件名保持可读。
 
